@@ -102,8 +102,19 @@ A **[Colorfulstory](https://colorfulstory.com.br)** é um **estúdio oficial de 
 
 #### 🤖 IA & Automação
 
+IAs que eu uso no dia a dia, **no meu ranking** (da 1ª à 10ª):
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/1%C2%BA-Claude_%C2%B7_Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="1º Claude"/>
+  <img src="https://img.shields.io/badge/2%C2%BA-ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="2º ChatGPT"/>
+  <img src="https://img.shields.io/badge/3%C2%BA-Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="3º Gemini"/>
+  <img src="https://img.shields.io/badge/4%C2%BA-Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="4º Grok"/>
+  <img src="https://img.shields.io/badge/5%C2%BA-DeepSeek-4D6BFE?style=for-the-badge" alt="5º DeepSeek"/>
+  <img src="https://img.shields.io/badge/6%C2%BA-Kimi-1A1A2E?style=for-the-badge" alt="6º Kimi"/>
+  <img src="https://img.shields.io/badge/7%C2%BA-Qwen-615CED?style=for-the-badge" alt="7º Qwen"/>
+  <img src="https://img.shields.io/badge/8%C2%BA-Mistral-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="8º Mistral"/>
+  <img src="https://img.shields.io/badge/9%C2%BA-Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="9º Perplexity"/>
+  <img src="https://img.shields.io/badge/10%C2%BA-GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="10º GitHub Copilot"/>
 </p>
 
 #### ☁️ Deploy & Ferramentas
