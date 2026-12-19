@@ -52,7 +52,7 @@
   <text x="68" y="160" class="t" fill="#ffffff" font-size="58" font-weight="700">João de Mattos</text>
   <rect x="70" y="180" width="120" height="4" rx="2" fill="url(#accent)"/>
   <text x="70" y="226" class="t" fill="#e4e4f5" font-size="24" font-weight="600">AI Systems &amp; Automation Developer</text>
-  <text x="70" y="260" class="t" fill="#9a9ab8" font-size="18">CEO @ Colorfulstory · Full Stack · Engenharia de Áudio · Blumenau, SC</text>
+  <text x="70" y="260" class="t" fill="#9a9ab8" font-size="18">Full Stack Dev @ Colorfulstory · Engenharia de Áudio · Blumenau, SC</text>
 
   <!-- audio equalizer -->
   <g transform="translate(70,290)">

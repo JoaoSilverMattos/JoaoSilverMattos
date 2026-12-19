@@ -28,7 +28,7 @@
 
 Sou **desenvolvedor formado em Análise e Desenvolvimento de Sistemas** e **técnico em Mecânica**. Trabalho com o que mais gosto: **criar e automatizar**. Uso IA como ferramenta central de desenvolvimento para entregar sistemas completos com rapidez, sem abrir mão de segurança e organização.
 
-- 🎙️ **Colorfulstory:** um dos CEOs do estúdio de dublagem remoto, onde também cuido da tecnologia e da mixagem.
+- 🎙️ **Colorfulstory:** sócio e desenvolvedor do estúdio de dublagem remota, onde cuido da tecnologia e da mixagem.
 - 🤖 **Foco:** sistemas com IA, automação de processos e ferramentas internas.
 - 💻 **Full Stack:** React, Supabase e PostgreSQL, do layout às regras de acesso no banco.
 - 🎧 **Áudio:** engenheiro de mixagem nas produções de dublagem do estúdio.
@@ -44,7 +44,7 @@ Sou **desenvolvedor formado em Análise e Desenvolvimento de Sistemas** e **téc
 
 ### 🎙️ Projeto em destaque: Colorfulstory Platform
 
-A **[Colorfulstory](https://colorfulstory.com.br)** é um **estúdio oficial de dublagem remota**, localização e produção de áudio (CNPJ 67.498.575/0001-57). Sou **um dos CEOs** da empresa e desenvolvi toda a **plataforma digital** do estúdio: três sistemas que dividem o mesmo backend.
+A **[Colorfulstory](https://colorfulstory.com.br)** é um **estúdio oficial de dublagem remota**, localização e produção de áudio (CNPJ 67.498.575/0001-57). Sou **sócio e desenvolvedor** da empresa e criei toda a **plataforma digital** do estúdio: três sistemas que dividem o mesmo backend.
 
 | | O que é |
 |---|---|
