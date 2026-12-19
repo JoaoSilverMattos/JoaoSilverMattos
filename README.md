@@ -17,6 +17,12 @@
   <a href="mailto:joao.otaviosilveiramattos@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
   </a>
+  <a href="https://joao-de-mattos.vercel.app">
+    <img src="https://img.shields.io/badge/Portfólio-joao--de--mattos-1b1a17?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+  </a>
+  <a href="https://wa.me/5549999703583">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
   <a href="https://colorfulstory.com.br">
     <img src="https://img.shields.io/badge/Colorfulstory-no_ar-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Colorfulstory"/>
   </a>
@@ -68,6 +74,28 @@ A **[Colorfulstory](https://colorfulstory.com.br)** é um **estúdio oficial de 
 </p>
 
 > O código é proprietário da empresa e fica num repositório privado. Mostro a arquitetura numa conversa técnica.
+
+---
+
+### 🌙 dcyou: rede de perfis com assistente de IA
+
+O **[dcyou](https://dcyou.com.br)** é uma página de perfil para quem vive no Discord: jogos, livros, filmes e pensamentos num só endereço. Projeto meu, no ar e com **135 perfis criados**.
+
+- 🤖 **Assistente com Gemini:** você conversa por texto ou áudio e ele monta o perfil por *function calling*, com histórico para desfazer.
+- 📚 **Estante** com busca em APIs públicas de jogos, livros e filmes.
+- 👥 **Rede:** explorar, seguir, curtir, contador de visitas e filtro por servidor do Discord.
+- 🔐 **Login com Discord e Google** via Supabase Auth, dados protegidos com Row Level Security.
+
+<p align="center">
+  <a href="https://dcyou.com.br"><img src="https://img.shields.io/badge/Site-dcyou.com.br-b8893d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"/></a>
+  <a href="https://github.com/JoaoSilverMattos/dcyou"><img src="https://img.shields.io/badge/Código-aberto-1f1f2e?style=for-the-badge&logo=github&logoColor=white" alt="Código"/></a>
+</p>
+
+---
+
+### 🎨 Portfólio
+
+Meu **[portfólio](https://joao-de-mattos.vercel.app)** é um projeto por si só: tema que muda do claro ao escuro conforme a rolagem, peças 3D de vidro com Three.js e um gerador que cria a prévia do site do seu negócio na hora. Bilíngue (PT/EN). [Código](https://github.com/JoaoSilverMattos/portfolio).
 
 ---
 
